@@ -63,7 +63,7 @@ body {
   line-height: 1.8;
   transform-origin: 50% 100%;
   opacity: 0;
-  animation: intro-crawl 200s linear forwards;
+  animation: intro-crawl 140s linear forwards;
 }
 
 .intro-crawl--visible {
@@ -1162,10 +1162,10 @@ body {
 
 @keyframes intro-crawl {
   0% {
-    transform: rotateX(25deg) translate3d(0, 500vh, 0);
+    transform: rotateX(25deg) translate3d(0, 400vh, 0);
   }
   100% {
-    transform: rotateX(25deg) translate3d(0, -400vh, 0);
+    transform: rotateX(25deg) translate3d(0, -300vh, 0);
   }
 }
 

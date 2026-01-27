@@ -1162,10 +1162,10 @@ body {
 
 @keyframes intro-crawl {
   0% {
-    transform: rotateX(25deg) translate3d(0, 400vh, 0);
+    transform: rotateX(25deg) translate3d(0, 500vh, 0);
   }
   100% {
-    transform: rotateX(25deg) translate3d(0, -300vh, 0);
+    transform: rotateX(25deg) translate3d(0, -400vh, 0);
   }
 }
 

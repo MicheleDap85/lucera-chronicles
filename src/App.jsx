@@ -1488,7 +1488,7 @@ function IntroScreen({ onFinish }) {
       <div className="intro-perspective">
         <div className={`intro-crawl ${started === true ? "intro-crawl--visible" : ""}`}>
           <p>
-            <strong>LUCERA, ANNO 2025.</strong>
+            <strong>LUCERA, ANNO 2026.</strong>
           </p>
           <p>
             Un’oscura e alquanto imbarazzante trasformazione incombe sulla città.

@@ -1025,6 +1025,10 @@ body {
   .intro-crawl--visible {
     animation-delay: -92s;
   }
+  .intro-crawl p {
+    font-size: 1.25rem;
+    line-height: 1.9;
+  }
 }
 
 @keyframes player-move {

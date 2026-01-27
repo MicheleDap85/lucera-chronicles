@@ -63,7 +63,7 @@ body {
   line-height: 1.8;
   transform-origin: 50% 100%;
   opacity: 0;
-  animation: intro-crawl 100s linear forwards;
+  animation: intro-crawl 140s linear forwards;
 }
 
 .intro-crawl--visible {
@@ -1023,7 +1023,7 @@ body {
 
 @media (min-width: 1024px) {
   .intro-crawl--visible {
-    animation-delay: -40s;
+    animation-delay: -20s;
   }
 }
 

@@ -67,7 +67,7 @@ body {
 }
 
 .intro-crawl--visible {
-  animation: intro-crawl 200s linear forwards;
+  animation: intro-crawl 140s linear forwards;
   opacity: 1;
 }
 

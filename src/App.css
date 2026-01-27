@@ -1023,7 +1023,7 @@ body {
 
 @media (min-width: 1024px) {
   .intro-crawl--visible {
-    animation-delay: -92s;
+    animation-delay: -45s;
   }
   .intro-crawl p {
     font-size: 1.25rem;

@@ -56,7 +56,7 @@ body {
 }
 
 .intro-crawl {
-  width: 70%;
+  width: 100%;
   max-width: 600px;
   text-align: justify;
   font-size: 1rem;
@@ -1023,7 +1023,7 @@ body {
 
 @media (min-width: 1024px) {
   .intro-crawl--visible {
-    animation-delay: -60s;
+    animation-delay: -80s;
   }
 }
 

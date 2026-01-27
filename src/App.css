@@ -1017,13 +1017,13 @@ body {
 
 @media (max-width: 600px) {
   .intro-crawl--visible {
-    animation: intro-crawl-mobile 100s linear forwards;
+    animation: intro-crawl-mobile 140s linear forwards;
   }
 }
 
 @media (min-width: 1024px) {
   .intro-crawl--visible {
-    animation-delay: -80s;
+    animation-delay: -60s;
   }
 }
 
